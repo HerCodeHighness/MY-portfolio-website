@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shrinidhi B Pai | Portfolio</title>
+  <meta name="description" content="Portfolio of Shrinidhi B Pai, a third-year B.Tech Information Science Engineering student interested in web development, Python and AI/ML.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <div class="layout">
+    <header class="side">
+      <div>
+        <img class="profile-photo" src="profile-photo.jpeg" alt="Portrait of Shrinidhi B Pai">
+        <h2>Shrinidhi B Pai</h2>
+      </div>
+
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button id="theme-toggle" type="button" aria-pressed="false">Dark mode</button>
+    </header>
+
+    <main id="main">
+      <section id="about" aria-labelledby="about-h">
+        <h2 id="about-h">About</h2>
+        <p>I'm a third-year B.Tech Information Science Engineering student at N.M.A.M. Institute of Technology (Nitte Deemed to be University), interested in exploring how technology can be used to build useful, user-friendly solutions. My current web development experience includes HTML, CSS and JavaScript, and I've also worked with React and Node.js.</p>
+        <p>I'm particularly interested in web development, Python and AI/ML. I enjoy learning new technologies, solving problems and applying what I learn by building practical projects. I also completed a two-month cloud computing internship with Smarted Innovations.</p>
+      </section>
+
+      <section id="skills" aria-labelledby="skills-h">
+        <h2 id="skills-h">Skills</h2>
+        <dl class="skills">
+          <div><dt>Front-end</dt><dd>HTML, CSS, JavaScript, React (basic)</dd></div>
+          <div><dt>Back-end</dt><dd>Node.js</dd></div>
+          <div><dt>Programming</dt><dd>Python, C, C++, Java (basic)</dd></div>
+          <div><dt>Tools</dt><dd>GitHub, VS Code</dd></div>
+        </dl>
+      </section>
+
+      <section id="projects" aria-labelledby="projects-h">
+        <h2 id="projects-h">Projects</h2>
+
+        <article class="project">
+          <h3>Personal Portfolio Website</h3>
+          <p>A personal website showcasing my background, skills and projects, built with HTML, CSS and JavaScript.</p>
+          <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <p>You're already here! This website is my personal portfolio, built using HTML, CSS and JavaScript.</p>
+        </article>
+
+        <article class="project">
+          <h3>Focus List – Task Tracker</h3>
+          <p>A task-tracking web application designed to help users organise tasks and stay focused.</p>
+          <ul class="tags" aria-label="Technologies"><li>Web development</li></ul>
+          <a href="https://hercodehighness.github.io/focuslist-task-tracker/" target="_blank" rel="noopener noreferrer">View live project</a>
+        </article>
+
+        <article class="project">
+          <h3>Guess the Number</h3>
+          <p>An interactive number-guessing game where users try to find the randomly selected number.</p>
+          <ul class="tags" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          <a href="https://hercodehighness.github.io/week-3-webdev/" target="_blank" rel="noopener noreferrer">View live project</a>
+        </article>
+      </section>
+
+      <section id="contact" aria-labelledby="contact-h">
+        <h2 id="contact-h">Contact</h2>
+        <p>Send me a message and your email app will open with it ready to send. You can also write to <a href="mailto:shrinidhibpai26@gmail.com">shrinidhibpai26@gmail.com</a>.</p>
+        <p>Find me on <a href="https://www.linkedin.com/in/shrinidhibpai/" target="_blank" rel="noopener noreferrer">LinkedIn</a> or <a href="https://github.com/HerCodeHighness" target="_blank" rel="noopener noreferrer">GitHub</a>.</p>
+
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <p class="error" id="name-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email">Your email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="error" id="email-error" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <p class="error" id="message-error" role="alert"></p>
+          </div>
+          <button type="submit">Send message</button>
+          <p id="form-status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <footer>© <span id="year"></span> Shrinidhi B Pai</footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
